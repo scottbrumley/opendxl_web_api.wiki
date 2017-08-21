@@ -1,8 +1,10 @@
 # Capabilities:
+## FireEye
 1.  Real-time FireEye to McAfee TIE file reputation updates
     * FireEye URL (http://opendxlapi:5000/tie/fireeye/setfile/your_token)
     * Instructions to configure FireEye (https://github.com/scottbrumley/opendxl_web_api/blob/master/docs/fireeye.md)
-2.  Manual HTTP file reputation change
+## Manual HTTP Access
+1.  Manual HTTP file reputation change
     * http://127.0.0.1:5000/tie/setfile/?sha1=sha1_hash_for_file&token=your_auth_token
     * Parameters:
        * token - Security Token defined in opendxl_web_api.py as a static. Better practice to use a solution like Vault Hashicorp
@@ -20,15 +22,18 @@
           * most_likely_malicious
           * known_malicious
           * not_set
-3.  Manual HTTP file reputation query
+2.  Manual HTTP file reputation query
     * http://127.0.0.1:5000/tie/getfile/?sha1=sha1_hash_for_file&token=your_auth_token
 4.  HTTP API for setting and queuing file reputations from TIE for automations
+## Run 
 5.  Run as docker container
     * [Instructions for running in docker](https://github.com/scottbrumley/opendxl_web_api/blob/master/docs/dockerdeploy.md)
     * [Docker Hub](https://hub.docker.com/r/sbrumley/opendxl-webapi/)
 6.  Run as a docker SWARM
     * [Instructions for running in docker swarm](https://github.com/scottbrumley/opendxl_web_api/blob/master/docs/dockerswarm.md)
+## Develop
 7.  Develop in Vagrant (creates a fully automated development environment)
     * Build Environment (use vssh.sh)
+## Monitor
 8.  Monitor Queues (still beta-ish)
     * URL is http://yourserver:5000/dxl
