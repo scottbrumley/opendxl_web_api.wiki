@@ -2,8 +2,8 @@ Welcome to the OpenDXL Web API wiki!
 
 Capabilities:
 1.  Real-time FireEye to McAfee TIE file reputation updates
-    *FireEye URL (http://opendxlapi:5000/tie/fireeye/setfile/your_token)
-    *Instructions to configure FireEye (https://github.com/scottbrumley/opendxl_web_api/blob/master/docs/fireeye.md)
+    * FireEye URL (http://opendxlapi:5000/tie/fireeye/setfile/your_token)
+    * Instructions to configure FireEye (https://github.com/scottbrumley/opendxl_web_api/blob/master/docs/fireeye.md)
 2.  Manual HTTP file reputation change
     *http://127.0.0.1:5000/tie/setfile/?sha1=sha1_hash_for_file&token=your_auth_token
     *Parameters:
